@@ -1,0 +1,11 @@
+#profile-photo {
+  border: 5px solid #1f3a5f;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn:hover {
+  background-color: #e07a1f;
+  border-color: #e07a1f;
+}

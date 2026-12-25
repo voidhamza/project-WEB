@@ -1,0 +1,22 @@
+body {
+  background-color: #f2f5f9;
+}
+
+h2 {
+  color: #1f3a5f;
+  border-bottom: 2px solid #e07a1f;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+main {
+  max-width: 900px;
+}
+
+nav a:hover {
+  background-color: #e07a1f;
+}
+
+li {
+  margin-bottom: 6px;
+}

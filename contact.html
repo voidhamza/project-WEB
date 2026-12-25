@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Hamza Rhimi</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header class="bg-primary text-white text-center py-4">
+    <h1>Hamza Rhimi</h1>
+    <p class="mb-0">Computer Engineering Student</p>
+  </header>
+  <nav class="navbar navbar-expand navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="academic.html">Academic</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="internships.html">Internships</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonial.html">IIT</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="container my-4">
+    <section class="bg-white border rounded p-4 mb-4">
+      <h2>Contact me</h2>
+      <p>Fill in the form and your email app will open with the message ready to send.</p>
+      <form id="contactForm" action="mailto:rhimihamza90@gmail.com" method="post" enctype="text/plain">
+        <div class="mb-3">
+          <label for="name" class="form-label">Your name</label>
+          <input type="text" class="form-control" id="name" name="name">
+          <div class="text-danger small" id="nameError"></div>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Your email</label>
+          <input type="email" class="form-control" id="email" name="email">
+          <div class="text-danger small" id="emailError"></div>
+        </div>
+        <div class="mb-3">
+          <label for="subject" class="form-label">Subject</label>
+          <select class="form-select" id="subject" name="subject">
+            <option value="Question">Question</option>
+            <option value="Project">Project idea</option>
+            <option value="Internship">Internship offer</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" name="message" rows="6"></textarea>
+          <div class="text-danger small" id="messageError"></div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+      <p id="sent" class="text-success fw-bold mt-3 mb-0"></p>
+    </section>
+    <aside>
+      <section class="bg-white border rounded p-4 mb-4">
+        <h2>Other ways to reach me</h2>
+        <ul class="mb-0">
+          <li>Email: <a href="mailto:rhimihamza90@gmail.com">rhimihamza90@gmail.com</a></li>
+          <li>Phone: +216 99 696 995</li>
+          <li>GitHub: <a href="https://github.com/voidhamza" target="_blank">github.com/voidhamza</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/hamza-rhimi-a26132395" target="_blank">linkedin.com/in/hamza-rhimi</a></li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 Hamza Rhimi - Web Programming 1 project, IIT Sfax</p>
+  </footer>
+  <script src="js/contact.js"></script>
+</body>
+</html>

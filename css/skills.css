@@ -1,0 +1,8 @@
+td:first-child {
+  font-weight: bold;
+  width: 35%;
+}
+
+.badge {
+  padding: 8px 14px;
+}

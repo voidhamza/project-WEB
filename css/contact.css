@@ -1,0 +1,10 @@
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #e07a1f;
+  box-shadow: 0 0 0 3px rgba(224, 122, 31, 0.25);
+}
